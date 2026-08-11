@@ -1,8 +1,14 @@
 # About Me
 
-Hi, I'm **Your Name**.
+Hi, I'm **Akshaya**.
+B.Tech CSE Student
+Learning Git & GitHub
+Interested in Java And Web Development
 
-- 🎓 Student/Developer
-- 💻 Interested in Web Development & AI
-- 🌱 Currently learning React and Node.js
-- 📫 Email: your@email.com
+## Skills
+- C
+- Java
+- HTML
+- CSS
+
+Email: makshaya_cse2405w0@mgit.ac.in
